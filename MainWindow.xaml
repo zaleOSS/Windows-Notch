@@ -1,0 +1,20 @@
+<Window x:Class="Notch.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Notch"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ResizeMode="NoResize"
+        ShowInTaskbar="False"
+        Width="254" Height="32"
+        UseLayoutRounding="True"
+        RenderOptions.EdgeMode="Unspecified">
+    <Grid>
+        <!-- 真实 macOS 刘海：单个连续 Path，贴顶 y=0。
+             主体宽 234，总高 32。顶部反圆角 R=10，底部凸圆角 R=12。 -->
+        <Path Fill="Black"
+              Data="M 0,0 L 10,0 A 10,10 0 0 1 20,10 L 20,20 A 12,12 0 0 0 32,32 L 222,32 A 12,12 0 0 0 234,20 L 234,10 A 10,10 0 0 1 244,0 L 254,0 Z"/>
+    </Grid>
+</Window>
