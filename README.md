@@ -68,10 +68,6 @@ schtasks /create /tn "Windows-Notch" /tr "path\Notch.exe" /sc onlogon /rl highes
 | Window Transparency | `AllowsTransparency=True` + `Background=Transparent` |
 | Click-through | `WS_EX_TRANSPARENT` extended style |
 | No Alt+Tab | `WS_EX_TOOLWINDOW` extended style |
-| No Focus Stealing | `WS_EX_NOACTIVATE` extended style |
-| Always on Top | `SetWindowPos(HWND_TOPMOST)` + 16ms timer continuous refresh |
-| Z-Order Lock | Intercept `WM_WINDOWPOSCHANGING`, force `hwndInsertAfter = HWND_TOPMOST` |
-| Position Lock | `LocationChanged` event + timer dual protection, auto-correct on deviation |
 
 ## Project Structure
 
